@@ -1,0 +1,105 @@
+{
+  "tags": [
+    {
+      "name": "Demo_BMS",
+      "tagType": "Folder",
+      "tags": [
+        {
+          "name": "CRAC_01",
+          "tagType": "Folder",
+          "tags": [
+            {
+              "name": "FanRunning",
+              "tagType": "AtomicTag",
+              "valueSource": "memory",
+              "dataType": "Boolean",
+              "value": true,
+              "documentation": "Simulated fan status"
+            },
+            {
+              "name": "OperatingMode",
+              "tagType": "AtomicTag",
+              "valueSource": "memory",
+              "dataType": "String",
+              "value": "Cooling",
+              "documentation": "Simulated equipment mode"
+            },
+            {
+              "name": "SupplyTemperature",
+              "tagType": "AtomicTag",
+              "valueSource": "memory",
+              "dataType": "Float8",
+              "value": 22.5,
+              "engUnit": "degC",
+              "documentation": "Simulated supply air temperature"
+            }
+          ]
+        },
+        {
+          "name": "PDU_01",
+          "tagType": "Folder",
+          "tags": [
+            {
+              "name": "ActivePower",
+              "tagType": "AtomicTag",
+              "valueSource": "memory",
+              "dataType": "Float8",
+              "value": 95.2,
+              "engUnit": "kW",
+              "documentation": "Simulated output active power"
+            },
+            {
+              "name": "BreakerClosed",
+              "tagType": "AtomicTag",
+              "valueSource": "memory",
+              "dataType": "Boolean",
+              "value": true,
+              "documentation": "Simulated breaker position"
+            }
+          ]
+        },
+        {
+          "name": "UPS_01",
+          "tagType": "Folder",
+          "tags": [
+            {
+              "name": "BatteryRuntime",
+              "tagType": "AtomicTag",
+              "valueSource": "memory",
+              "dataType": "Int4",
+              "value": 35,
+              "engUnit": "min",
+              "documentation": "Simulated runtime remaining"
+            },
+            {
+              "name": "LoadPercent",
+              "tagType": "AtomicTag",
+              "valueSource": "memory",
+              "dataType": "Float8",
+              "value": 42.5,
+              "engUnit": "%",
+              "documentation": "Simulated load percentage"
+            },
+            {
+              "name": "OnBattery",
+              "tagType": "AtomicTag",
+              "valueSource": "memory",
+              "dataType": "Boolean",
+              "value": false,
+              "documentation": "Simulated battery operation state"
+            },
+            {
+              "name": "OutputVoltage",
+              "tagType": "AtomicTag",
+              "valueSource": "memory",
+              "dataType": "Float8",
+              "value": 480.0,
+              "engUnit": "V",
+              "documentation": "Simulated UPS output voltage"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

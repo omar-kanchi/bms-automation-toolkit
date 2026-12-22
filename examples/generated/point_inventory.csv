@@ -1,0 +1,10 @@
+tag_path,ignition_type,initial_value,unit,description
+Demo_BMS/CRAC_01/FanRunning,Boolean,true,,Simulated fan status
+Demo_BMS/CRAC_01/OperatingMode,String,"""Cooling""",,Simulated equipment mode
+Demo_BMS/CRAC_01/SupplyTemperature,Float8,22.5,degC,Simulated supply air temperature
+Demo_BMS/PDU_01/ActivePower,Float8,95.2,kW,Simulated output active power
+Demo_BMS/PDU_01/BreakerClosed,Boolean,true,,Simulated breaker position
+Demo_BMS/UPS_01/BatteryRuntime,Int4,35,min,Simulated runtime remaining
+Demo_BMS/UPS_01/LoadPercent,Float8,42.5,%,Simulated load percentage
+Demo_BMS/UPS_01/OnBattery,Boolean,false,,Simulated battery operation state
+Demo_BMS/UPS_01/OutputVoltage,Float8,480.0,V,Simulated UPS output voltage
